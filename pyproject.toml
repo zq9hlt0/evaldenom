@@ -3,18 +3,18 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "evaldenom"
-version = "0.1.0"
+version = "0.1.1"
 readme = "README.md"
-authors = [{name = "Anish Pentyala"}]
+authors = [{name = "zq9hlt0"}]
 keywords = ["evaluation", "data-validation", "machine-learning"]
 description = "Offline intended-coverage and identity preflight for evaluation exports"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 dependencies = []
 [project.urls]
-Homepage = "https://github.com/anishpentyala/evaldenom"
-Repository = "https://github.com/anishpentyala/evaldenom"
-Issues = "https://github.com/anishpentyala/evaldenom/issues"
+Homepage = "https://github.com/zq9hlt0/evaldenom"
+Repository = "https://github.com/zq9hlt0/evaldenom"
+Issues = "https://github.com/zq9hlt0/evaldenom/issues"
 
 [project.scripts]
 evaldenom = "evaldenom.cli:cli"

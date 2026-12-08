@@ -1,6 +1,6 @@
 # evaldenom
 
-[![Tests](https://github.com/anishpentyala/evaldenom/actions/workflows/ci.yml/badge.svg)](https://github.com/anishpentyala/evaldenom/actions)
+[![Tests](https://github.com/zq9hlt0/evaldenom/actions/workflows/ci.yml/badge.svg)](https://github.com/zq9hlt0/evaldenom/actions)
 
 Check that evaluation exports cover the cases you intended to measure before
 comparing their scores. Offline, Python standard library only.
@@ -22,7 +22,7 @@ four-observation fixture: two cases with two trials each. The candidate drops
 both hard-case trials.
 
 ```sh
-git clone https://github.com/anishpentyala/evaldenom.git
+git clone https://github.com/zq9hlt0/evaldenom.git
 cd evaldenom
 python -m pip install .
 evaldenom freeze examples/cases.jsonl --metrics examples/metrics.json --output manifest.json
@@ -132,7 +132,7 @@ are synthetic local measurements, not general speed or memory promises.
 ## Install from source
 
 ```sh
-git clone https://github.com/anishpentyala/evaldenom.git
+git clone https://github.com/zq9hlt0/evaldenom.git
 cd evaldenom
 python -m pip install .
 ```
